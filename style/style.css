@@ -1,0 +1,122 @@
+.stApp {
+    background-color: #182334;
+    color: #E2EAF2;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+h1,
+h2,
+h3 {
+    color: #8BC5D8 !important;
+    font-weight: 700 !important;
+}
+
+p,
+label {
+    color: #ffffff !important;
+}
+
+section[data-testid="stSidebar"] {
+    background-color: #142030;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #D8E5EF !important;
+}
+
+
+.stTextInput input,
+.stNumberInput input {
+    background-color: #243449 !important;
+    color: #EAF2F8 !important;
+    border: 1px solid #40566D !important;
+    border-radius: 8px !important;
+}
+
+
+.stSelectbox div[data-baseweb="select"] {
+    background-color: #243449 !important;
+    border-radius: 8px !important;
+}
+
+
+.stTextInput input:focus,
+.stNumberInput input:focus {
+    border: 1px solid #6BAFC0 !important;
+    box-shadow: 0 0 0 2px rgba(107, 175, 192, 0.15) !important;
+}
+
+
+.stButton button {
+    background-color: #4C91A5 !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    padding: 0.55rem 1.2rem !important;
+    transition: 0.2s ease;
+}
+
+
+.stButton button:hover {
+    background-color: #6BAFC0 !important;
+    color: #142030 !important;
+    transform: translateY(-2px);
+}
+
+
+.stTabs [data-baseweb="tab-list"] {
+    background-color: #202F42;
+    padding: 7px;
+    border-radius: 9px;
+    gap: 6px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: #B9C9D8 !important;
+    border-radius: 7px;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #354D63 !important;
+    color: #9DD8E5 !important;
+}
+
+
+[data-testid="stForm"] {
+    background-color: #202F42;
+    padding: 22px;
+    border: 1px solid #35485D;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #40566D;
+    border-radius: 9px;
+    overflow: hidden;
+}
+
+
+[data-testid="stAlert"] {
+    border-radius: 9px;
+}
+
+
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #526B80;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #182334;
+}
